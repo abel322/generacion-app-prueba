@@ -1,0 +1,13 @@
+{
+  "name": "app-factory-pro",
+  "version": "1.0.0",
+  "description": "Sistema automatizado para generar apps móviles",
+  "scripts": {
+    "dev": "cd web && npm run dev",
+    "build": "cd web && npm run build",
+    "generate-app": "node scripts/generateApp.js"
+  },
+  "keywords": ["app", "generator", "react-native", "automation"],
+  "author": "App Factory Pro",
+  "license": "MIT"
+}
